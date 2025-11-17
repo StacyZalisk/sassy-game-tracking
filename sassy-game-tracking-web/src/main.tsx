@@ -4,11 +4,16 @@ import { createBrowserRouter } from 'react-router'
 import { RouterProvider } from 'react-router/dom'
 import './index.css'
 import App from './App.tsx'
+import TestPage from './TestPage.tsx'
 
 const router = createBrowserRouter([
   {
     path: "/",
-    element: <App></App>,
+    element: <App/>,
+  },
+  {
+    path: "/test",
+    element: <TestPage/>
   },
 ]);
 
