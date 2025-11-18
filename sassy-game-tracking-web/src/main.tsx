@@ -22,7 +22,7 @@ const router = createBrowserRouter([
 
 const defaultQueryFn = async ( { queryKey }: { queryKey: QueryKey } ) => {
   const { data } = await axios.get(
-    `http://localhost:1994${queryKey[0]}`,
+    `https://localhost:1994${queryKey[0]}`,
   )
   return data
 }
