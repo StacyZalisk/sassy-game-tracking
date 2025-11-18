@@ -25,8 +25,8 @@ public class TestController : ControllerBase
     public ActionResult SWGOH()
     {
         var name = _swgohDb.territory_battles
-            .Where(b => b.ID == 1)
-            .Select(b => b.Name);
+            .Where(b => b.id == 1)
+            .Select(b => b.name);
 
         return Ok(name);
     }
