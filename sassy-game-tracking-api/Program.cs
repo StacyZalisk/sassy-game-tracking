@@ -1,9 +1,15 @@
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Configuration;
+using sassy_game_tracking_api.Data;
+using System.Runtime.CompilerServices;
+
 namespace sassyGameTracking;
 
 public class Program
 {
     public static void Main(string[] args)
     {
+
         var builder = WebApplication.CreateBuilder(args);
 
         builder.Services.AddControllers();
@@ -15,6 +21,8 @@ public class Program
                     builder.WithOrigins("http://localhost:5173");
                 });
         });
+        builder.Services.AddDbContext<SWGOHDbContext>(options =>
+            options.UseNpgsql(builder.Configuration["ConnectionStrings:SWGOHConnection"]));
 
         var app = builder.Build();
 
