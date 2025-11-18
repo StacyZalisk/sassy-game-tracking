@@ -6,8 +6,12 @@ export default function App() {
 
   let navigate = useNavigate();
 
-  const {error, data} = useQuery({
+  const {error: error, data: data} = useQuery({
     queryKey:['/test/hello'],
+  })
+
+  const {error: errorDB, data: dataDB} = useQuery({
+    queryKey:['/test/swgoh'],
   })
 
   return (
@@ -19,6 +23,9 @@ export default function App() {
       {}
       { data && <div>We have a response!</div> }
       { error && <div>Err</div> } 
+      <h2>Testing the DB Connection</h2>
+      { dataDB && <div>The DB worked</div> }
+      { errorDB && <div>Err</div> } 
     </>
   )
 }
