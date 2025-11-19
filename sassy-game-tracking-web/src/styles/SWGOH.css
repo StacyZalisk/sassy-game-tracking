@@ -1,0 +1,50 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.dippy-lightsabers {
+  margin: 50px 0px;
+  display: flex;
+  flex-direction: column;
+
+  .blue-saber {
+    display: flex;
+    margin-bottom: 10px;
+
+    .hilt {
+      min-width: 75px;
+      min-height: 25px;
+      border-radius: 5px 0px 0px 5px;
+      background-color: gray;
+    }
+  
+    .blade {
+      min-width: 500px;
+      min-height: 25px;
+      border-radius: 0px 20px 20px 0px;
+      background-color: cyan;
+    }
+  }
+
+  .red-saber {
+    display: flex;
+    margin-bottom: 10px;
+
+    .hilt {
+      min-width: 75px;
+      min-height: 25px;
+      border-radius: 0px 5px 5px 0px;
+      background-color: gray;
+    }
+  
+    .blade {
+      min-width: 500px;
+      min-height: 25px;
+      border-radius: 20px 0px 0px 20px;
+      background-color: red;
+    }
+  }
+}
