@@ -6,8 +6,8 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import axios from 'axios'
 import './index.css'
 import App from './App.tsx'
-import TestPage from './TestPage.tsx'
-import SWGOHHome from './pages/SWGOHHome.tsx'
+import TestPage from './pages/TestPage.tsx'
+import SWGOHHome from './pages/SWGOH/SWGOHHome.tsx'
 import type { QueryKey } from '@tanstack/react-query'
 
 const router = createBrowserRouter([

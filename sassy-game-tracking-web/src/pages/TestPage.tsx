@@ -1,5 +1,5 @@
 import { useNavigate } from 'react-router'
-import './App.css'
+import '@src/App.css'
 
 export default function TestPage() {
 
