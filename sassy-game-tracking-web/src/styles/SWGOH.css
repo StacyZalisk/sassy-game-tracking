@@ -5,52 +5,46 @@
   text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
-}
-
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
-}
-
-.card {
-  padding: 2em;
-}
-
-.read-the-docs {
-  color: #888;
-}
-
-.site-selector-container {
-  display: flex;
-  justify-content: center;
-
-  .site-selector-button {
-    margin: 10px;
-  }
-}
-
 .dippy-lightsabers {
-  margin: 100px 0px;
+  margin: 50px 0px;
   display: flex;
+  flex-direction: column;
+
+  .blue-saber {
+    display: flex;
+    margin-bottom: 10px;
+
+    .hilt {
+      min-width: 75px;
+      min-height: 25px;
+      border-radius: 5px 0px 0px 5px;
+      background-color: gray;
+    }
+  
+    .blade {
+      min-width: 500px;
+      min-height: 25px;
+      border-radius: 0px 20px 20px 0px;
+      background-color: cyan;
+    }
+  }
+
+  .red-saber {
+    display: flex;
+    margin-bottom: 10px;
+
+    .hilt {
+      min-width: 75px;
+      min-height: 25px;
+      border-radius: 0px 5px 5px 0px;
+      background-color: gray;
+    }
+  
+    .blade {
+      min-width: 500px;
+      min-height: 25px;
+      border-radius: 20px 0px 0px 20px;
+      background-color: red;
+    }
+  }
 }
