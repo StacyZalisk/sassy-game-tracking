@@ -4,7 +4,7 @@ import '@src/styles/SWGOH.css'
 export default function SWGOHNavigationHeader() {
     return (
         <>
-            <div>hey yo I'm the header</div>
+            <div className="navigation-header">hey yo I'm the header</div>
         </>
     )
 }
