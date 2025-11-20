@@ -1,4 +1,5 @@
 import { useNavigate } from 'react-router'
+import SWGOHNavigationHeader from '@components/SWGOH/SWGOHNavigationHeader';
 import '@src/styles/SWGOH.css'
 
 // Homepage for the SWGOH application
@@ -7,6 +8,7 @@ export default function SWGOHHome() {
 
     return (
         <>
+            <SWGOHNavigationHeader />
             <h1>SWGOH Tracking</h1>
             <div className="dippy-lightsabers">
                 <div className="blue-saber">
