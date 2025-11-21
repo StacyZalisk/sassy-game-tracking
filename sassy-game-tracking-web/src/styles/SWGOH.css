@@ -1,5 +1,7 @@
 .navigation-header {
   text-align: left;
+  min-width: 100%;
+  display: flex;
 }
 
 .dippy-lightsabers {
