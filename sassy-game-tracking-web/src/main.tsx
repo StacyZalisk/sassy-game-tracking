@@ -9,6 +9,7 @@ import App from './App.tsx'
 import TestPage from './pages/TestPage.tsx'
 import SWGOHHome from './pages/SWGOH/SWGOHHome.tsx'
 import type { QueryKey } from '@tanstack/react-query'
+import { ThemeProvider, createTheme } from '@mui/material/styles';
 
 const router = createBrowserRouter([
   {
@@ -33,6 +34,11 @@ const defaultQueryFn = async ( { queryKey }: { queryKey: QueryKey } ) => {
   return data
 }
 
+const darkTheme = createTheme({
+  palette: {
+    mode: 'dark',
+  },
+});
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -45,8 +51,10 @@ const queryClient = new QueryClient({
 createRoot(document.getElementById('root')!).render(
 
   <StrictMode>
-    <QueryClientProvider client={queryClient}>
-      <RouterProvider router={router} />
-    </QueryClientProvider>
+    <ThemeProvider theme={darkTheme}>
+      <QueryClientProvider client={queryClient}>
+        <RouterProvider router={router} />
+      </QueryClientProvider>
+    </ThemeProvider>
   </StrictMode>,
 )
