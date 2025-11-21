@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { useNavigate } from 'react-router'
 import Button from '@mui/material/Button';
 import Menu from '@mui/material/Menu';
 import MenuItem from '@mui/material/MenuItem';
@@ -15,6 +16,7 @@ enum menuTypes {
 
 // A navigation header to display across the top of all SWGOH pages
 export default function SWGOHNavigationHeader() {
+    let navigate = useNavigate();
 
     // State variables for differente menu item anchors
     const [characterAnchorEl, setCharacterAnchorEl] = useState<null | HTMLElement>(null);
@@ -35,11 +37,11 @@ export default function SWGOHNavigationHeader() {
         }
     };
 
-
     return (
         <>
             <div className="navigation-header">
-                <Button>Home</Button>
+                <Button onClick={() => navigate("/")}>Site Home</Button>
+                <Button onClick={() => navigate("/swgoh")}>SWGOH Home</Button>
                 {/* Character Menu & Button */}
                 <Button 
                     onClick={(event) => openMenu(menuTypes.character, event)}>
