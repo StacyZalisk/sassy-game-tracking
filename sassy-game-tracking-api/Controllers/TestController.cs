@@ -1,9 +1,9 @@
 ﻿using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Mvc;
-using sassyGameTracking.Data;
+using SassyGameTracking.Data;
 using System.Net;
 
-namespace sassyGameTracking.Controllers;
+namespace SassyGameTracking.Controllers;
 
 [ApiController]
 [Route("test")]

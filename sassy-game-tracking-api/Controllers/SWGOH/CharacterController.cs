@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using sassyGameTracking.Data;
+using SassyGameTracking.Data;
 
-namespace sassyGameTracking.Controllers.SWGOH;
+namespace SassyGameTracking.Controllers.SWGOH;
 
 [ApiController]
 [Route("swgoh/characters")]

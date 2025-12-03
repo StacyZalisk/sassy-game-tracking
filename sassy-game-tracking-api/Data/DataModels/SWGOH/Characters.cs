@@ -1,7 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore.Metadata.Builders;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace sassyGameTracking.Data.Models.SWGOH
+namespace SassyGameTracking.Data.Models.SWGOH
 {
     /**
      * A class representing basic SWGOH character data

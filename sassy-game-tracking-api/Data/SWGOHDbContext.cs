@@ -1,8 +1,8 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using sassyGameTracking.Data.Models.SWGOH;
+using SassyGameTracking.Data.Models.SWGOH;
 using System;
 
-namespace sassyGameTracking.Data
+namespace SassyGameTracking.Data
 {
     public class SWGOHDbContext:DbContext
     {
