@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Mvc;
-using sassy_game_tracking_api.Data;
+using sassyGameTracking.Data;
 using System.Net;
 
 namespace sassyGameTracking.Controllers;

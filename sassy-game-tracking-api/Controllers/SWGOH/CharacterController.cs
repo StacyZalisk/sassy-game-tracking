@@ -1,5 +1,5 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using sassy_game_tracking_api.Data;
+using sassyGameTracking.Data;
 
 namespace sassyGameTracking.Controllers.SWGOH;
 
@@ -19,11 +19,10 @@ public class CharacterController : ControllerBase
     [HttpGet("/")]
     public ActionResult GetCharacters()
     {
-        var name = _swgohDb.territory_battles
-            .Where(b => b.id == 1)
-            .Select(b => b.name);
+        var Name = _swgohDb.characters
+            .Select(b => b.Name);
 
-        return Ok(name);
+        return Ok(Name);
     }
 }
 

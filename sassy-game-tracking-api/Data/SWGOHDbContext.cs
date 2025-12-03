@@ -1,8 +1,8 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using sassy_game_tracking_api.Data.Models;
+using sassyGameTracking.Data.Models.SWGOH;
 using System;
 
-namespace sassy_game_tracking_api.Data
+namespace sassyGameTracking.Data
 {
     public class SWGOHDbContext:DbContext
     {
@@ -10,6 +10,7 @@ namespace sassy_game_tracking_api.Data
         {
         }
 
-        public DbSet<TerritoryBattleTypes> territory_battles { get; set; }
+        public DbSet<Character> characters { get; set; }
+        public DbSet<TerritoryBattleTypes> territory_battles { get; set; }        
     }
 }
