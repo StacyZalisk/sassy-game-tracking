@@ -9,11 +9,13 @@ export default function App() {
 
   return (
     <>
-      <h1>Welcome to Sassy's Game Tracking!</h1>
-      <div>Click a button to navigate to that game's tracking site</div>
-      <div className="site-selector-container">
-        <button className="site-selector-button" onClick={() => navigate("/test")}>To Test Page</button>
-        <button className="site-selector-button" onClick={() => navigate("/swgoh")}>To SWGOH</button>
+      <div className="page-content">
+        <h1>Welcome to Sassy's Game Tracking!</h1>
+        <div>Click a button to navigate to that game's tracking site</div>
+        <div className="site-selector-container">
+          <button className="site-selector-button" onClick={() => navigate("/test")}>To Test Page</button>
+          <button className="site-selector-button" onClick={() => navigate("/swgoh")}>To SWGOH</button>
+        </div>
       </div>
     </>
   )
