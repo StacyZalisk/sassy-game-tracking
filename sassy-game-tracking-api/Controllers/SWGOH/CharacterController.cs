@@ -14,9 +14,9 @@ public class CharacterController : ControllerBase
     }
 
     /* 
-     * Returns basic character data for all characters in the DB
+     * Returns a list of all character names in the database
      */
-    [HttpGet("")]
+    [HttpGet("list")]
     public ActionResult GetCharacters()
     {
         var Name = _swgohDb.characters

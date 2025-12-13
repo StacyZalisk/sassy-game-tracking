@@ -13,6 +13,7 @@ export default defineConfig({
     alias: {
       '@src': path.resolve(__dirname, 'src/'),
       '@components': path.resolve(__dirname, 'src/components'),
+      '@data': path.resolve(__dirname, 'src/data'),
       '@styles': path.resolve(__dirname, 'src/styles')
     }
   },
