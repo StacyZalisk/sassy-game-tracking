@@ -12,7 +12,7 @@ export default function CharacterHome() {
     });
 
     // Create an object with a button for each character
-    const characterList = data?.map(name => <div>{name}</div>);
+    const characterList = data?.map(name => <div className='character-name-item'>{name}</div>);
 
     return (
         <>
