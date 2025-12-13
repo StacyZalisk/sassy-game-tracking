@@ -50,9 +50,10 @@
 
 .character-list {
   display: flex;
+  flex-wrap: wrap;
   gap: 10px;
 
   .character-name-item {
-    width: 100px;
+    width: 200px;
   }
 }
