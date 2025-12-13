@@ -20,6 +20,15 @@ export default function SWGOHNavigationHeader() {
 
     // State variables for differente menu item anchors
     const [characterAnchorEl, setCharacterAnchorEl] = useState<null | HTMLElement>(null);
+
+    // Universal event to navigate to a page
+    const navigateToPage = (route: string, menu: menuTypes) => {
+        // Close the menu  
+        closeMenu(menu);
+
+        // Navigate to the page provided
+        navigate(route);
+    }
  
     // Universal event to open a menu, uses menuType to select which menu to open
     const openMenu = (menuType: menuTypes, event: React.MouseEvent<HTMLButtonElement>) => {
@@ -29,7 +38,7 @@ export default function SWGOHNavigationHeader() {
         }
     };
 
-    // Universal to close a menu, uses MenuType to select menu to close
+    // Universal event to close a menu, uses MenuType to select menu to close
     const closeMenu = (menuType: menuTypes) => {
         switch (menuType) {
             case menuTypes.character:
@@ -57,7 +66,7 @@ export default function SWGOHNavigationHeader() {
                         'aria-labelledby': 'basic-button',
                     },
                     }}>
-                    <MenuItem onClick={() => closeMenu(menuTypes.character)}>Teams</MenuItem>
+                    <MenuItem onClick={() => navigateToPage("/swgoh/characters", menuTypes.character)}>All Characters</MenuItem>
                 </Menu>
                 {/* Journey Menu & Button */}
                 <Button>Journey</Button>

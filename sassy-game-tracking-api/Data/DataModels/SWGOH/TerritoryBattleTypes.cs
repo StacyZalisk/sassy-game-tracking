@@ -1,4 +1,4 @@
-﻿namespace sassy_game_tracking_api.Data.Models
+﻿namespace SassyGameTracking.Data.Models.SWGOH
 {
     public class TerritoryBattleTypes
     {

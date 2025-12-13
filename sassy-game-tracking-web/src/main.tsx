@@ -8,6 +8,7 @@ import './index.css'
 import App from './App.tsx'
 import TestPage from './pages/TestPage.tsx'
 import SWGOHHome from './pages/SWGOH/SWGOHHome.tsx'
+import CharacterHome from './pages/SWGOH/CharacterSelect.tsx'
 import type { QueryKey } from '@tanstack/react-query'
 import { ThemeProvider, createTheme } from '@mui/material/styles';
 
@@ -24,6 +25,11 @@ const router = createBrowserRouter([
   {
     path: "/swgoh",
     element: <SWGOHHome/>
+  },
+  // Navigation for the SWGOH show all characters page
+  {
+    path: "/swgoh/characters",
+    element: <CharacterHome/>
   },
 ])
 

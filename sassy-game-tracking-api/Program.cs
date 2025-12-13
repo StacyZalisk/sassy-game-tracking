@@ -1,9 +1,9 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
-using sassy_game_tracking_api.Data;
+using SassyGameTracking.Data;
 using System.Runtime.CompilerServices;
 
-namespace sassyGameTracking;
+namespace SassyGameTracking;
 
 public class Program
 {
