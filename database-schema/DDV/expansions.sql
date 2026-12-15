@@ -5,7 +5,7 @@
 CREATE TABLE IF NOT EXISTS public.expansions
 (
     id integer NOT NULL DEFAULT nextval('expansions_id_seq'::regclass),
-    expansion_name character varying(100)[] COLLATE pg_catalog."default",
+    expansion_name character varying(100) COLLATE pg_catalog."default",
     release_date date,
     CONSTRAINT expansions_pkey PRIMARY KEY (id)
 )
