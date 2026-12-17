@@ -11,13 +11,13 @@ CREATE TABLE IF NOT EXISTS public.user_critters
     CONSTRAINT user_critters_pkey PRIMARY KEY (id),
     CONSTRAINT "fk1_user-critters_critters" FOREIGN KEY (critter_id)
         REFERENCES public.critters (id) MATCH SIMPLE
-        ON UPDATE NO ACTION
-        ON DELETE NO ACTION
+        ON UPDATE CASCADE
+        ON DELETE RESTRICT
         NOT VALID,
     CONSTRAINT "fk1_user-critters_users" FOREIGN KEY (user_id)
         REFERENCES public.users (user_id) MATCH SIMPLE
-        ON UPDATE NO ACTION
-        ON DELETE NO ACTION
+        ON UPDATE CASCADE
+        ON DELETE RESTRICT
         NOT VALID
 )
 
