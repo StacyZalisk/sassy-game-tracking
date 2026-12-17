@@ -9,6 +9,7 @@ import App from './App.tsx'
 import TestPage from './pages/TestPage.tsx'
 import SWGOHHome from './pages/SWGOH/SWGOHHome.tsx'
 import CharacterHome from './pages/SWGOH/CharacterSelect.tsx'
+import DDVHome from './pages/DDV/DDVHome.tsx'
 import type { QueryKey } from '@tanstack/react-query'
 import { ThemeProvider, createTheme } from '@mui/material/styles';
 
@@ -30,6 +31,11 @@ const router = createBrowserRouter([
   {
     path: "/swgoh/characters",
     element: <CharacterHome/>
+  },
+  // Navigation for the DDV landing page
+  {
+    path: "/ddv",
+    element: <DDVHome/>
   },
 ])
 

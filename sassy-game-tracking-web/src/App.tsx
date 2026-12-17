@@ -15,6 +15,7 @@ export default function App() {
         <div className="site-selector-container">
           <button className="site-selector-button" onClick={() => navigate("/test")}>To Test Page</button>
           <button className="site-selector-button" onClick={() => navigate("/swgoh")}>To SWGOH</button>
+          <button className="site-selector-button" onClick={() => navigate("/ddv")}>To DDV</button>
         </div>
       </div>
     </>
