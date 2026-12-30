@@ -4,7 +4,7 @@
 
 CREATE TABLE IF NOT EXISTS public.users
 (
-    user_id integer NOT NULL DEFAULT nextval('users_user_id_seq'::regclass),
+    user_id integer NOT NULL GENERATED ALWAYS AS IDENTITY ( INCREMENT 1 START 1 MINVALUE 1 MAXVALUE 2147483647 CACHE 1 ),
     username character varying(100) COLLATE pg_catalog."default",
     platform character varying(50) COLLATE pg_catalog."default",
     CONSTRAINT users_pkey PRIMARY KEY (user_id)
